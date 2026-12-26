@@ -1,13 +1,11 @@
 # Box Docs
 
-This repository is the separated documentation for the [Box PHP DI container](https://gitlab.com/valvoid/box/code). 
-For a user-friendly, rendered version of this documentation, visit the [detail page](https://valvoid.com/registry/packages/104/box-php-dependency-injection-container/docs) 
-of the package.
+This repository contains the documentation for the [Box](https://gitlab.com/valvoid/box/code) PHP DI container.
+For a user-friendly, rendered version of the documentation, visit the package's [detail page](https://valvoid.com/registry/packages/104/box-php-dependency-injection-container/docs).
 
 ## Contribution
 
-Each merge request serves as confirmation to transfer ownership to the project
-and must meet the following criteria:
+Each merge request serves as confirmation of ownership transfer to the project and must meet the following criteria:
 
 - The code is your own intellectual property.
 - Neutral content. Free from political bias, for example.
