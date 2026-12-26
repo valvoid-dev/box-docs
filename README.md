@@ -1,6 +1,6 @@
 # Box Docs
 
-This repository contains the documentation for the [Box](https://gitlab.com/valvoid/box/code) PHP DI container.
+This repository contains the documentation for the [Box](https://github.com/valvoid-dev/box) PHP DI container.
 For a user-friendly, rendered version of the documentation, visit the package's [detail page](https://valvoid.com/registry/packages/104/box-php-dependency-injection-container/docs).
 
 ## Contribution
